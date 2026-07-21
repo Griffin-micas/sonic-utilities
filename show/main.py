@@ -73,6 +73,8 @@ from . import srv6
 from . import switch
 from . import icmp
 from . import copp
+from . import ptp
+from . import synce
 
 # Global Variables
 PLATFORM_JSON = 'platform.json'
@@ -304,6 +306,8 @@ def cli(ctx):
 # Add groups from other modules
 cli.add_command(acl.acl)
 cli.add_command(chassis_modules.chassis)
+cli.add_command(ptp.ptp)
+cli.add_command(synce.synce)
 cli.add_command(dropcounters.dropcounters)
 cli.add_command(fabric.fabric)
 cli.add_command(feature.feature)

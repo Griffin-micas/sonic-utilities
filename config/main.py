@@ -71,6 +71,8 @@ from . import switchport
 from . import dns
 from . import bgp_cli
 from . import stp
+from . import ptp
+from . import synce
 
 # mock masic APIs for unit test
 try:
@@ -1757,6 +1759,8 @@ config.add_command(aaa.tacacs)
 config.add_command(aaa.radius)
 config.add_command(bmc.bmc)
 config.add_command(chassis_modules.chassis)
+config.add_command(ptp.ptp)
+config.add_command(synce.synce)
 config.add_command(liquid_cool.liquid_cool)
 config.add_command(console.console)
 config.add_command(fabric.fabric)
